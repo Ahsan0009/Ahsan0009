@@ -12,10 +12,10 @@ AI Automation Engineer. I build n8n workflows, AI agents and API integrations th
 
 ## What I work with
 
-**Automation:** n8n, webhooks, REST APIs, error handling, retries
-**AI:** AI agents with tool calling, Claude, Gemini, prompt design
-**Data and hosting:** Supabase, PostgreSQL, Docker, AWS
-**Code:** JavaScript, TypeScript, Node.js, Next.js
+- **Automation:** n8n, webhooks, REST APIs, error handling, retries
+- **AI:** AI agents with tool calling, Claude, Gemini, prompt design
+- **Data and hosting:** Supabase, PostgreSQL, Docker, AWS
+- **Code:** JavaScript, TypeScript, Node.js, Next.js
 
 ## Contact
 
